@@ -26,6 +26,36 @@
   ],
   "tracks": [
     {
+      "slug": "aruga-still-awake",
+      "title": "Still Awake",
+      "genre": "EDM",
+      "bpm": 128,
+      "released": "2026-12-01",
+      "cover": "media/covers/aruga-still-awake.jpg",
+      "audio": "media/audio/aruga-still-awake-preview.mp3",
+      "preview": true,
+      "drops": [
+        11,
+        26,
+        41,
+        58
+      ],
+      "downloadable": false,
+      "shorts": [
+        "aruga-still-awake-3",
+        "aruga-still-awake-5",
+        "aruga-still-awake-7",
+        "aruga-still-awake-13"
+      ],
+      "links": {},
+      "producer": "aruga",
+      "moods": [
+        "focus",
+        "drive"
+      ],
+      "fullTrack": "not-published"
+    },
+    {
       "slug": "aruga-sweet-wind",
       "title": "Sweet Wind",
       "genre": "EDM",
@@ -40,7 +70,12 @@
         52
       ],
       "downloadable": false,
-      "shorts": [],
+      "shorts": [
+        "aruga-sweet-wind-2",
+        "aruga-sweet-wind-3",
+        "aruga-sweet-wind-6",
+        "aruga-sweet-wind-15"
+      ],
       "links": {},
       "producer": "aruga",
       "moods": [
@@ -96,6 +131,7 @@
       "shorts": [
         "aruga-eclipse-ray-1",
         "aruga-eclipse-ray-3",
+        "aruga-eclipse-ray-4",
         "aruga-eclipse-ray-5",
         "aruga-eclipse-ray-6"
       ],

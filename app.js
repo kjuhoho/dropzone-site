@@ -66,7 +66,8 @@ function renderCues() {
 
 function renderShorts() {
   const g = $("shortGrid");
-  g.innerHTML = shorts.map(s => {
+  const order = new Map(tracks.map((t, i) => [t.slug, i])); // 곡 목록(최신순)과 같은 순서로 — 새 영상이 아래에 묻히지 않게
+  g.innerHTML = [...shorts].sort((a, b) => (order.get(a.track) ?? 99) - (order.get(b.track) ?? 99)).map(s => {
     const t = tracks.find(x => x.slug === s.track);
     const ext = Object.entries(s.external || {}).find(([, u]) => u);
     return `<div class="short" data-id="${s.id}"><img src="${s.poster}" alt="" loading="lazy">

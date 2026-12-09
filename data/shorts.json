@@ -183,7 +183,9 @@
       "video": "media/shorts/aruga-eclipse-ray-1.mp4",
       "poster": "media/shorts/aruga-eclipse-ray-1.jpg",
       "dropAt": 15,
-      "external": {},
+      "external": {
+        "youtube": "https://www.youtube.com/shorts/E7QWPlclP0Y"
+      },
       "source": "eclipse-ray__01_warp-5a06a_drop15s.mp4"
     },
     {
@@ -221,7 +223,9 @@
       "video": "media/shorts/aruga-hoping-star-8.mp4",
       "poster": "media/shorts/aruga-hoping-star-8.jpg",
       "dropAt": 78,
-      "external": {},
+      "external": {
+        "youtube": "https://www.youtube.com/shorts/MDJxzTtnt_A"
+      },
       "source": "hoping-star__08_skyline-6d7cb_drop78s.mp4"
     },
     {
@@ -230,7 +234,9 @@
       "video": "media/shorts/aruga-hoping-star-12.mp4",
       "poster": "media/shorts/aruga-hoping-star-12.jpg",
       "dropAt": 14,
-      "external": {},
+      "external": {
+        "youtube": "https://www.youtube.com/shorts/W6AWFTGd0nM"
+      },
       "source": "hoping-star-v1__v1_02_lasers-c7590_drop14s.mp4"
     },
     {
@@ -239,7 +245,9 @@
       "video": "media/shorts/aruga-hoping-star-13.mp4",
       "poster": "media/shorts/aruga-hoping-star-13.jpg",
       "dropAt": 190,
-      "external": {},
+      "external": {
+        "youtube": "https://www.youtube.com/shorts/CCd-h_zAdNw"
+      },
       "source": "hoping-star-v1__v1_03_footage-b1ab1_drop190s.mp4"
     },
     {
@@ -250,6 +258,97 @@
       "dropAt": 78,
       "external": {},
       "source": "hoping-star-v1__v1_08_ribbons-0e043_drop78s.mp4"
+    },
+    {
+      "id": "aruga-sweet-wind-2",
+      "track": "aruga-sweet-wind",
+      "video": "media/shorts/aruga-sweet-wind-2.mp4",
+      "poster": "media/shorts/aruga-sweet-wind-2.jpg",
+      "dropAt": 53,
+      "external": {
+        "youtube": "https://www.youtube.com/shorts/EiMfB88bDvg"
+      },
+      "source": "sweet-wind__02_ledmatrix-4cc5a_drop53s.mp4"
+    },
+    {
+      "id": "aruga-sweet-wind-3",
+      "track": "aruga-sweet-wind",
+      "video": "media/shorts/aruga-sweet-wind-3.mp4",
+      "poster": "media/shorts/aruga-sweet-wind-3.jpg",
+      "dropAt": 135,
+      "external": {
+        "youtube": "https://www.youtube.com/shorts/BdSt4xOxYBI"
+      },
+      "source": "sweet-wind__03_footage-a629d_drop135s.mp4"
+    },
+    {
+      "id": "aruga-sweet-wind-6",
+      "track": "aruga-sweet-wind",
+      "video": "media/shorts/aruga-sweet-wind-6.mp4",
+      "poster": "media/shorts/aruga-sweet-wind-6.jpg",
+      "dropAt": 135,
+      "external": {
+        "youtube": "https://www.youtube.com/shorts/XxYq-qnyEDk"
+      },
+      "source": "sweet-wind__06_skyline-6f11d_drop135s.mp4"
+    },
+    {
+      "id": "aruga-sweet-wind-15",
+      "track": "aruga-sweet-wind",
+      "video": "media/shorts/aruga-sweet-wind-15.mp4",
+      "poster": "media/shorts/aruga-sweet-wind-15.jpg",
+      "dropAt": 97,
+      "external": {},
+      "source": "sweet-wind-v1__v1_05_warp-44f71_drop97s.mp4"
+    },
+    {
+      "id": "aruga-still-awake-3",
+      "track": "aruga-still-awake",
+      "video": "media/shorts/aruga-still-awake-3.mp4",
+      "poster": "media/shorts/aruga-still-awake-3.jpg",
+      "dropAt": 48,
+      "external": {
+        "youtube": "https://www.youtube.com/shorts/7av0tMc3sfY"
+      },
+      "source": "still-awake__03_type-be168_drop48s.mp4"
+    },
+    {
+      "id": "aruga-still-awake-5",
+      "track": "aruga-still-awake",
+      "video": "media/shorts/aruga-still-awake-5.mp4",
+      "poster": "media/shorts/aruga-still-awake-5.jpg",
+      "dropAt": 33,
+      "external": {},
+      "source": "still-awake__05_ribbons-71768_drop33s.mp4"
+    },
+    {
+      "id": "aruga-still-awake-7",
+      "track": "aruga-still-awake",
+      "video": "media/shorts/aruga-still-awake-7.mp4",
+      "poster": "media/shorts/aruga-still-awake-7.jpg",
+      "dropAt": 142,
+      "external": {},
+      "source": "still-awake__07_lasers-6a69a_drop142s.mp4"
+    },
+    {
+      "id": "aruga-still-awake-13",
+      "track": "aruga-still-awake",
+      "video": "media/shorts/aruga-still-awake-13.mp4",
+      "poster": "media/shorts/aruga-still-awake-13.jpg",
+      "dropAt": 97,
+      "external": {},
+      "source": "still-awake-v1__v1_03_footage-3a50a_drop97s.mp4"
+    },
+    {
+      "id": "aruga-eclipse-ray-4",
+      "track": "aruga-eclipse-ray",
+      "video": "media/shorts/aruga-eclipse-ray-4.mp4",
+      "poster": "media/shorts/aruga-eclipse-ray-4.jpg",
+      "dropAt": 135,
+      "external": {
+        "youtube": "https://www.youtube.com/shorts/4hnBatwIQds"
+      },
+      "source": "eclipse-ray__04_type-ffd43_drop135s.mp4"
     }
   ]
 }
